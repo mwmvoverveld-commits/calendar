@@ -1,0 +1,78 @@
+14:30
+21 SEP
+Hoeven	Rood Wit W
+14:00
+28 SEP
+Virtus	Hoeven
+14:30
+05 OKT
+Hoeven	Moerse Boys
+14:00
+12 OKT
+Victoria 03	Hoeven
+14:30
+26 OKT
+Hoeven	DIA
+14:30
+02 NOV
+BSC	Hoeven
+14:30
+09 NOV
+Hoeven	Beek Vooruit
+14:00
+16 NOV
+Bavel	Hoeven
+14:30
+23 NOV
+Hoeven	Zundert
+14:00
+30 NOV
+Steen	Hoeven
+14:30
+07 DEC
+Hoeven	DOSKO
+14:00
+18 JAN
+Terheijden	Hoeven
+14:30
+25 JAN
+Hoeven	HVV 24
+14:00
+01 FEB
+Rood Wit W	Hoeven
+14:30
+08 FEB
+Hoeven	Virtus
+14:30
+01 MRT
+Moerse Boys	Hoeven
+14:30
+08 MRT
+Hoeven	Victoria 03
+14:30
+15 MRT
+DIA	Hoeven
+14:30
+22 MRT
+Hoeven	BSC
+14:00
+29 MRT
+Beek Vooruit	Hoeven
+14:30
+12 APR
+Hoeven	Bavel
+14:30
+19 APR
+Zundert	Hoeven
+14:30
+26 APR
+Hoeven	Steen
+14:00
+10 MEI
+DOSKO	Hoeven
+14:30
+17 MEI
+HVV 24	Hoeven
+14:30
+25 MEI
+Hoeven	Terheijden
